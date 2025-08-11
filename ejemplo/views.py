@@ -7,7 +7,7 @@ from rest_framework.views import APIView
 class ClassEjemplo(APIView):
 
     def get(self, request):
-        return HttpResponse("Metodo GET")
+        return HttpResponse(f"Metodo GET | id={request.GET.get('id', None)} | slug={request.GET.get('slug')}")
 
     def post(self, request):
         return HttpResponse("Metodo POST")
